@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context="imcs.kubementor.module.produk.ProdukActivity">
+
+    <LinearLayout
+        android:id="@+id/no_data"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:src="@drawable/produk_kosong"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"></ImageView>
+
+        <TextView
+            android:textSize="@dimen/font_m"
+            android:textColor="@color/gray"
+            android:textAlignment="center"
+            android:text="Belum ada produk yang masukan.."
+            android:layout_marginTop="10dp"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"></TextView>
+
+        <Button
+
+            android:id="@+id/btnTambahProduk1"
+            android:textAllCaps="false"
+            android:padding="10dp"
+            android:drawableLeft="@drawable/ic_add_white_24dp"
+            android:text="Tambah Produk"
+            android:textColor="@color/white"
+            android:background="@drawable/button_primary"
+            android:layout_margin="15dp"
+            android:layout_width="180dp"
+            android:layout_height="40dp"></Button>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/data"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.cardview.widget.CardView
+            android:outlineAmbientShadowColor="@color/white_gray"
+            android:outlineSpotShadowColor="@color/gray"
+            android:layout_margin="10dp"
+            app:cardElevation="10dp"
+            app:cardMaxElevation="10dp"
+            app:cardCornerRadius="5dp"
+            android:layout_width="match_parent"
+            android:layout_height="90dp">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="100dp"
+                    android:layout_height="70dp">
+
+                    <TextView
+                        android:textStyle="normal"
+                        android:id="@+id/total_produk"
+                        android:textColor="@color/gray"
+                        android:text="10"
+                        android:textSize="40dp"
+                        android:textAlignment="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+                    <TextView
+                        android:textSize="@dimen/font_m"
+                        android:textAlignment="center"
+                        android:textColor="@color/colorPrimary"
+                        android:text="Produk"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"></TextView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:background="@color/white_gray"
+                    android:layout_width="1dp"
+                    android:layout_height="70dp"></LinearLayout>
+
+                <Button
+
+                    android:id="@+id/btnTambahProduk2"
+                    android:textAllCaps="false"
+                    android:padding="10dp"
+                    android:drawableLeft="@drawable/ic_add_white_24dp"
+                    android:text="Tambah Produk"
+                    android:textColor="@color/white"
+                    android:background="@drawable/button_primary"
+                    android:layout_margin="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp">
+
+                </Button>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+
+            android:textColor="@color/black"
+            android:layout_margin="10dp"
+            android:text="Daftar Produk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></TextView>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:padding="5dp"
+            android:id="@+id/rvProduk"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+        </androidx.recyclerview.widget.RecyclerView>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

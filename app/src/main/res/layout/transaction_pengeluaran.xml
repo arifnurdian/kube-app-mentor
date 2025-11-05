@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/constraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context="imcs.kubementor.module.transaction.ui.main.PlaceholderFragment">
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <include layout="@layout/transaction_cv_total_pengeluaran"></include>
+
+        <LinearLayout
+            android:id="@+id/data"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_marginLeft="15dp"
+                android:textColor="@color/gray"
+                android:text="Riwayat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"></TextView>
+
+            <ListView
+                android:id="@+id/lvPengeluaran"
+                android:layout_marginBottom="60dp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"></ListView>
+
+            <Button
+                android:textColor="@color/white"
+                android:textAllCaps="false"
+                android:text="Buat transaksi"
+                android:background="@drawable/button_primary"
+                android:id="@+id/btnAddTrx"
+                android:layout_marginTop="-60dp"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"></Button>
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+
+    <LinearLayout
+        android:id="@+id/no_data"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:src="@drawable/trx_kosong"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"></ImageView>
+
+        <TextView
+            android:textSize="@dimen/font_m"
+            android:textColor="@color/gray"
+            android:layout_marginTop="20dp"
+            android:text="Belum ada transaksi yang masukan.."
+            android:textAlignment="center"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"></TextView>
+
+        <Button
+            android:padding="10dp"
+            android:drawableLeft="@drawable/ic_add_white_24dp"
+            android:textColor="@color/white"
+            android:textAllCaps="false"
+            android:text="Buat transaksi"
+            android:background="@drawable/button_primary"
+            android:id="@+id/btnAddTrx2"
+            android:layout_marginTop="20dp"
+            android:layout_width="180dp"
+            android:layout_height="40dp"></Button>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

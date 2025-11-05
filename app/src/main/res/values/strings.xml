@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">KUBE for Mentor</string>
+    <string name="version_name">Version 1.0</string>
+    <string name="google_api">AIzaSyB5xYgeP1tSgBzKFK9ecbpxu7RUXqJ5T20</string>
+
+    <string name="today">Hari ini</string>
+    <string name="yesterday">Kemarin</string>
+    <string name="tomorrow">Besok</string>
+
+    <string name="msg_processing">Sedang memproses</string>
+    <string name="no_data">Tidak ada data</string>
+    <string name="time_out">Koneksi server terputus</string>
+    <string name="network_error">Jaringan error</string>
+
+    <string name="konsultasi">Konsultasi</string>
+    <string name="profile">Profil</string>
+    <string name="bantuan">Bantuan</string>
+    <string name="laporan">Laporan</string>
+    <string name="transaksi">Transaksi</string>
+    <string name="mart">Kube Mart</string>
+    <string name="produk">Produk</string>
+    <string name="detail_produk">Detail Produk</string>
+    <string name="tambah_produk">Tambah Produk</string>
+    <string name="edit_produk">Edit Produk</string>
+
+    <string name="post">Artikel</string>
+    <string name="agenda">Agenda</string>
+
+    <string name="detail_laporan">Detail Laporan</string>
+    <string name="setting">Setting</string>
+    <string name="notification">Notifikasi</string>
+    <string name="detail_bantuan">Detail Bantuan</string>
+    <string name="all_post">Semua Artikel</string>
+    <string name="view_post">Lihat Artikel</string>
+    <string name="sort">Urutkan</string>
+    <string name="title_activity_agenda">AgendaActivity</string>
+    <string name="tab_text_1">Tab 1</string>
+    <string name="tab_text_2">Tab 2</string>
+    <string name="title_activity_transaction">Transaksi</string>
+
+</resources>    

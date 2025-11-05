@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context="imcs.kubementor.module.laporan.LaporanBaruActivity">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_margin="16dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:textColor="@color/gray"
+                    android:text="Isi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"></TextView>
+
+                <TextView
+                    android:layout_marginLeft="5dp"
+                    android:text="Laporan"
+                    android:textColor="@color/colorPrimary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                </TextView>
+            </LinearLayout>
+            <EditText
+                android:layout_marginTop="10dp"
+                android:padding="10dp"
+                android:id="@+id/nama_laporan"
+                android:textSize="@dimen/font_l"
+                android:hint="Nama Laporan"
+                android:background="@drawable/edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"></EditText>
+
+            <EditText
+                android:layout_marginTop="10dp"
+                android:padding="10dp"
+                android:id="@+id/deskripsi"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_l"
+                android:hint="Masukan Deskripsi Laporan"
+                android:background="@drawable/edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"></EditText>
+
+            <EditText
+                android:clickable="true"
+                android:focusable="false"
+                android:layout_marginTop="10dp"
+                android:id="@+id/tgl_laporan"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_l"
+                android:hint="Tgl. Laporan"
+                android:background="@drawable/edit_text"
+                android:layout_width="150dp"
+                android:layout_height="45dp"></EditText>
+
+            <LinearLayout
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.balysv.materialripple.MaterialRippleLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="100dp"
+                    app:mrl_rippleAlpha="0.2"
+                    app:mrl_rippleColor="@color/gray"
+                    app:mrl_rippleDuration="350"
+                    app:mrl_rippleFadeDuration="75"
+                    app:mrl_rippleHover="true"
+                    android:layout_margin="5dp"
+                    app:mrl_rippleOverlay="true">
+
+                    <LinearLayout
+
+                        android:id="@+id/lampiran1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="@drawable/bg_lampiran"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:visibility="gone"
+                            android:id="@+id/foto_lampiran1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                        </ImageView>
+
+                        <LinearLayout
+                            android:gravity="center"
+                            android:id="@+id/label_lampiran1"
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <ImageView
+                                android:tint="@color/colorPrimary"
+                                android:src="@drawable/ic_add_black_24dp"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"></ImageView>
+
+                            <TextView
+                                android:textAlignment="center"
+                                android:textSize="@dimen/font_m"
+                                android:textColor="@color/colorPrimary"
+                                android:text="Lampiran"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"></TextView>
+
+                        </LinearLayout>
+
+
+
+                    </LinearLayout>
+                </com.balysv.materialripple.MaterialRippleLayout>
+
+                <com.balysv.materialripple.MaterialRippleLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="100dp"
+                    app:mrl_rippleAlpha="0.2"
+                    app:mrl_rippleColor="@color/gray"
+                    app:mrl_rippleDuration="350"
+                    app:mrl_rippleFadeDuration="75"
+                    app:mrl_rippleHover="true"
+                    android:layout_margin="5dp"
+                    app:mrl_rippleOverlay="true">
+
+                    <LinearLayout
+                        android:id="@+id/lampiran2"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="@drawable/bg_lampiran"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:visibility="gone"
+                            android:id="@+id/foto_lampiran2"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                        </ImageView>
+
+                        <LinearLayout
+                            android:gravity="center"
+                            android:id="@+id/label_lampiran2"
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <ImageView
+                                android:tint="@color/colorPrimary"
+                                android:src="@drawable/ic_add_black_24dp"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"></ImageView>
+
+                            <TextView
+                                android:textAlignment="center"
+                                android:textSize="@dimen/font_m"
+                                android:textColor="@color/colorPrimary"
+                                android:text="Lampiran"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"></TextView>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </com.balysv.materialripple.MaterialRippleLayout>
+                <com.balysv.materialripple.MaterialRippleLayout
+                    android:layout_width="0dp"
+                    android:layout_height="100dp"
+                    android:layout_weight="1"
+                    app:mrl_rippleAlpha="0.2"
+                    app:mrl_rippleColor="@color/gray"
+                    app:mrl_rippleDuration="350"
+                    app:mrl_rippleFadeDuration="75"
+                    app:mrl_rippleHover="true"
+                    android:layout_margin="5dp"
+                    app:mrl_rippleOverlay="true">
+
+                    <LinearLayout
+                        android:id="@+id/lampiran3"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="@drawable/bg_lampiran"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:visibility="gone"
+                            android:id="@+id/foto_lampiran3"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                        </ImageView>
+
+                        <LinearLayout
+                            android:gravity="center"
+                            android:id="@+id/label_lampiran3"
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <ImageView
+                                android:tint="@color/colorPrimary"
+                                android:src="@drawable/ic_add_black_24dp"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"></ImageView>
+
+                            <TextView
+                                android:textAlignment="center"
+                                android:textSize="@dimen/font_m"
+                                android:textColor="@color/colorPrimary"
+                                android:text="Lampiran"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"></TextView>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </com.balysv.materialripple.MaterialRippleLayout>
+
+            </LinearLayout>
+
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_marginBottom="20dp"
+                android:layout_marginTop="10dp"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:text="Simpan"
+                android:background="@drawable/button_primary_semi_round"
+                android:layout_width="match_parent"
+                android:layout_height="55dp">
+
+            </Button>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

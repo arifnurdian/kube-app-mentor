@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        app:cardCornerRadius="7dp"
+        android:outlineAmbientShadowColor="@color/white_gray"
+        android:outlineSpotShadowColor="@color/white_gray"
+        app:cardElevation="7dp"
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="100dp">
+
+        <com.balysv.materialripple.MaterialRippleLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:mrl_rippleAlpha="0.2"
+            app:mrl_rippleColor="@color/gray"
+            app:mrl_rippleDuration="350"
+            app:mrl_rippleFadeDuration="75"
+            app:mrl_rippleHover="true"
+            app:mrl_rippleOverlay="true">
+
+
+
+                <LinearLayout
+                    android:id="@+id/btnFilter"
+                    android:background="@color/colorPrimary"
+                    android:padding="5dp"
+                    android:layout_margin="0dp"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <LinearLayout
+                        android:gravity="center_vertical"
+                        android:layout_marginRight="130dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <TextView
+                            android:layout_marginLeft="10dp"
+
+                            android:textSize="@dimen/font_l"
+                            android:textColor="@color/white"
+                            android:text="Total Pemasukan"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"></TextView>
+
+                        <LinearLayout
+                            android:layout_marginLeft="10dp"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:textSize="@dimen/font_xxxxl"
+                                android:textColor="@color/white"
+                                android:text="Rp."
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"></TextView>
+
+                            <TextView
+                                android:id="@+id/total_pemasukan"
+                                android:textStyle="bold"
+                                android:layout_marginLeft="5dp"
+                                android:textSize="@dimen/font_xxxxl"
+                                android:textColor="@color/white"
+                                android:text="123.456.789"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_marginTop="10dp"
+
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:background="@drawable/button_primary_light_semi_round"
+                        android:layout_marginLeft="-130dp"
+                        android:layout_width="120dp"
+                        android:layout_height="30dp">
+                        <TextView
+                            android:id="@+id/txt_filter"
+                            android:textAlignment="center"
+                            android:layout_marginLeft="5dp"
+                            android:layout_marginRight="25dp"
+                            android:textColor="@color/white"
+                            android:text="Bulan ini"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                        </TextView>
+
+                        <ImageView
+                            android:layout_marginLeft="-25dp"
+                            android:src="@drawable/ic_arrow_down_white"
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"></ImageView>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+
+        </com.balysv.materialripple.MaterialRippleLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

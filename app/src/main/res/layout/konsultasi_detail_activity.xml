@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context="imcs.kubementor.module.konsultasi.KonsultasiDetailActivity">
+
+
+    <LinearLayout
+        android:id="@+id/no_data"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/laporan_kosong"></ImageView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Belum ada konsultasi"
+            android:textAlignment="center"
+            android:textColor="@color/gray"
+            android:textSize="@dimen/font_m"></TextView>
+
+        <Button
+            android:id="@+id/btnKonsultasi"
+            android:layout_marginTop="15dp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_primary"
+            android:textAllCaps="false"
+            android:text="Lakukan konsultasi"
+            android:layout_width="150dp"
+            android:layout_height="40dp"></Button>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/data"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvKonsultasi"
+            android:layout_marginBottom="60dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"></androidx.recyclerview.widget.RecyclerView>
+
+        <LinearLayout
+            android:background="@color/white"
+            android:gravity="center_vertical"
+            android:layout_marginTop="-60dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="60dp">
+
+            <EditText
+                android:id="@+id/txt_pesan"
+                android:layout_marginRight="100dp"
+                android:paddingLeft="20dp"
+                android:paddingRight="20dp"
+                android:hint="Tulis pesan"
+                android:background="@color/transparent"
+                android:layout_width="match_parent"
+                android:layout_height="50dp">
+
+            </EditText>
+
+            <ImageView
+                android:id="@+id/btnLampiran"
+                android:tint="@color/colorPrimary"
+                style="@style/Widget.AppCompat.CompoundButton.RadioButton"
+                android:padding="10dp"
+                android:layout_marginLeft="-100dp"
+                android:src="@drawable/ic_attach_file_black_24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"></ImageView>
+            <ImageView
+                android:id="@+id/btnSend"
+                android:tint="@color/colorPrimary"
+                style="@style/Widget.AppCompat.CompoundButton.RadioButton"
+                android:padding="10dp"
+                android:layout_marginLeft="-0dp"
+                android:src="@drawable/ic_send_black_24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"></ImageView>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

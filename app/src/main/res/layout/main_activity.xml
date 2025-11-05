@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:layout_height="match_parent"
+    tools:context="imcs.kubementor.MainActivity">
+
+    <FrameLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+    </FrameLayout>
+
+    <com.luseen.spacenavigation.SpaceNavigationView
+        android:id="@+id/space"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="bottom"
+
+        app:active_item_color="@color/colorPrimary"
+        app:centre_button_color="@color/colorPrimary"
+        app:inactive_item_color="@color/colorPrimary"
+        app:space_background_color="@color/white"
+        app:centre_button_icon="@drawable/ic_home"
+        app:space_item_icon_size="24dp"
+        app:space_item_icon_only_size="24dp"
+        app:space_item_text_size="24dp" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

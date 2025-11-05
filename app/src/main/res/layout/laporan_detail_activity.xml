@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    >
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+
+
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:layout_height="match_parent"
+    tools:context="imcs.kubementor.module.laporan.LaporanDetailActivity">
+
+    <LinearLayout
+        android:layout_margin="0dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="10dp"
+            android:id="@+id/judul_laporan"
+            android:textColor="@color/dark_gray"
+            android:textSize="@dimen/font_xxl"
+            android:text="@string/laporan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></TextView>
+
+        <TextView
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:id="@+id/tanggal_laporan"
+            android:textSize="@dimen/font_m"
+            android:textColor="@color/gray"
+            android:text="tanggal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></TextView>
+
+        <LinearLayout
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:textColor="@color/gray"
+                android:textSize="@dimen/font_l"
+                android:text="Isi Laporan"
+                android:layout_marginRight="110dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            </TextView>
+
+            <TextView
+                android:textSize="@dimen/font_xs"
+                android:id="@+id/status_laporan"
+                android:textColor="@color/white"
+                android:padding="5dp"
+                android:textAlignment="center"
+                android:text="Belum diverifikasi"
+                android:layout_marginLeft="-105dp"
+                android:background="@drawable/button_primary_round"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"></TextView>
+
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"
+            android:id="@+id/isi_laporan"
+            android:layout_marginTop="10dp"
+            android:text="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum"
+            android:textSize="@dimen/font_m"
+            android:textColor="@color/gray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></TextView>
+
+        <LinearLayout
+            android:layout_marginTop="10dp"
+            android:id="@+id/row_lampiran"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:visibility="gone"
+                android:textColor="@color/gray"
+                android:textSize="@dimen/font_l"
+                android:text="Lampiran"
+                android:layout_marginTop="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            </TextView>
+
+            <com.smarteist.autoimageslider.SliderView
+                android:background="@color/white"
+                android:id="@+id/imageSlider"
+                android:layout_width="match_parent"
+                android:minHeight="100dp"
+                app:sliderAnimationDuration="600"
+                app:sliderAutoCycleDirection="back_and_forth"
+                app:sliderIndicatorAnimationDuration="600"
+                app:sliderIndicatorGravity="center_horizontal|bottom"
+                app:sliderIndicatorMargin="5dp"
+                app:sliderIndicatorOrientation="horizontal"
+                app:sliderIndicatorPadding="2dp"
+                app:sliderIndicatorRadius="1.5dp"
+                app:sliderIndicatorMarginBottom="30dp"
+                app:sliderIndicatorSelectedColor="@color/colorPrimary"
+                app:sliderIndicatorUnselectedColor="@color/gray"
+                app:sliderScrollTimeInSec="3"
+                android:layout_height="360dp">
+
+            </com.smarteist.autoimageslider.SliderView>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+</ScrollView>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#20CE88</color>
+    <color name="colorPrimaryDark">#20CE88</color>
+    <color name="primaryLight">#70E3BA</color>
+    <color name="colorAccent">#20CE88</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_16">#29FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="dark_gray">#455A64</color>
+    <color name="white_gray">#E4E4E4</color>
+    <color name="white_gray2">#F8F8F8</color>
+    <color name="white_gray3">#F1F1F1</color>
+    <color name="gray">#929292</color>
+    <color name="gray2">#78849E</color>
+    <color name="gray2_29">#4A78849E</color>
+    <color name="gray3">#D7DBE2</color>
+    <color name="orange">#E5AF00</color>
+    <color name="white_green">#DBF8EE</color>
+    <color name="green">#81CB62</color>
+    <color name="green_light">#AFDE9B</color>
+</resources>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/white"
+    android:padding="20dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minWidth="1000dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/title"
+        android:textSize="@dimen/font_xl"
+        android:textColor="@color/colorPrimary"
+        android:text="Tambah Transaksi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"></TextView>
+
+    <LinearLayout
+        android:layout_marginTop="20dp"
+        android:background="@color/white_gray"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"></LinearLayout>
+
+    <TextView
+        android:textColor="@color/dark_gray"
+        android:layout_marginTop="10dp"
+        android:textSize="@dimen/font_l"
+        android:text="Nama transaksi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"></TextView>
+
+    <EditText
+        android:focusable="false"
+        android:id="@+id/nama_transaksi"
+        android:layout_marginTop="5dp"
+        android:padding="10dp"
+        android:textSize="@dimen/font_l"
+        android:hint=""
+        android:background="@drawable/edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"></EditText>
+
+    <TextView
+        android:textColor="@color/dark_gray"
+        android:layout_marginTop="10dp"
+        android:textSize="@dimen/font_l"
+        android:text="Akun"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"></TextView>
+
+    <EditText
+        android:focusable="false"
+        android:clickable="true"
+        android:id="@+id/nama_akun"
+        android:layout_marginTop="5dp"
+        android:padding="10dp"
+        android:textSize="@dimen/font_l"
+        android:hint="Pilih Akun"
+        android:background="@drawable/edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"></EditText>
+
+
+
+    <TextView
+        android:textColor="@color/dark_gray"
+        android:layout_marginTop="10dp"
+        android:textSize="@dimen/font_l"
+        android:text="Taggal Transaksi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"></TextView>
+
+    <EditText
+        android:focusable="false"
+        android:clickable="true"
+        android:id="@+id/tanggal_transaksi"
+        android:drawableTint="@color/gray"
+        android:drawableRight="@drawable/ic_date"
+        android:layout_marginTop="5dp"
+        android:padding="10dp"
+        android:textSize="@dimen/font_l"
+        android:hint=""
+        android:background="@drawable/edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"></EditText>
+
+
+    <TextView
+        android:textColor="@color/dark_gray"
+        android:layout_marginTop="10dp"
+        android:textSize="@dimen/font_l"
+        android:text="Jumlah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"></TextView>
+
+    <EditText
+        android:inputType="number"
+        android:id="@+id/nominal"
+        android:layout_marginTop="5dp"
+        android:padding="10dp"
+        android:textSize="@dimen/font_l"
+        android:hint="Nominal"
+        android:background="@drawable/edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"></EditText>
+
+    <TextView
+        android:textColor="@color/dark_gray"
+        android:layout_marginTop="10dp"
+        android:textSize="@dimen/font_l"
+        android:text="Lampiran"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"></TextView>
+
+    <com.balysv.materialripple.MaterialRippleLayout
+        android:layout_marginTop="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:mrl_rippleAlpha="0.2"
+        app:mrl_rippleColor="@color/gray"
+        app:mrl_rippleDuration="350"
+        app:mrl_rippleFadeDuration="75"
+        app:mrl_rippleHover="true"
+        app:mrl_rippleOverlay="true">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/upload"
+            android:gravity="center"
+            android:background="@drawable/edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="80dp">
+
+            <ImageView
+                android:visibility="gone"
+                android:id="@+id/preview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"></ImageView>
+
+            <ImageView
+                android:id="@+id/icon_upload"
+                android:src="@drawable/upload"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"></ImageView>
+
+        </LinearLayout>
+    </com.balysv.materialripple.MaterialRippleLayout>
+
+    <TextView
+        android:textColor="@color/dark_gray"
+        android:layout_marginTop="10dp"
+        android:textSize="@dimen/font_l"
+        android:text="Keterangan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"></TextView>
+
+    <EditText
+        android:id="@+id/keterangan"
+        android:layout_marginTop="5dp"
+        android:padding="10dp"
+        android:textSize="@dimen/font_l"
+        android:hint=""
+        android:background="@drawable/edit_text"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"></EditText>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_marginTop="10dp"
+        android:textAllCaps="false"
+        android:text="Simpan Transaksi"
+        android:textColor="@color/white"
+        android:background="@drawable/button_primary"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"></Button>
+</LinearLayout>

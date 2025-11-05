@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+
+    <LinearLayout
+        android:paddingLeft="5dp"
+        android:paddingRight="5dp"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="60dp">
+
+        <TextView
+            android:id="@+id/jenis_barang"
+            android:textSize="@dimen/font_xs"
+            android:gravity="center|left"
+            android:textColor="@color/gray2"
+            android:text="Jenis Barang"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"></TextView>
+
+        <TextView
+            android:textSize="@dimen/font_xs"
+            android:gravity="center|left"
+            android:textColor="@color/gray2"
+            android:id="@+id/satuan"
+            android:text="Satuan"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"></TextView>
+
+        <TextView
+            android:textSize="@dimen/font_xs"
+            android:gravity="center"
+            android:id="@+id/volume"
+            android:textAlignment="center"
+            android:textColor="@color/gray2"
+            android:text="Volume"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"></TextView>
+
+        <TextView
+            android:id="@+id/harga_satuan"
+            android:textSize="@dimen/font_xs"
+            android:gravity="center|right"
+            android:textColor="@color/gray2"
+            android:text="Harga Satuan"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"></TextView>
+
+        <TextView
+            android:textSize="@dimen/font_xs"
+            android:gravity="center|right"
+            android:id="@+id/sub_total"
+            android:textColor="@color/gray2"
+            android:text="Sub-Total"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"></TextView>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_marginBottom="5dp"
+        android:background="@color/white_gray"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"></LinearLayout>
+
+</LinearLayout>

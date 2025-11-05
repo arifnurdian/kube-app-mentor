@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardElevation="1dp"
+
+    app:cardMaxElevation="1dp"
+    android:layout_marginLeft="15dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginBottom="5dp"
+    android:layout_marginRight="10dp"
+    app:cardCornerRadius="20dp"
+    android:layout_width="247dp"
+    android:layout_height="157dp">
+    <com.balysv.materialripple.MaterialRippleLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:mrl_rippleAlpha="0.2"
+        app:mrl_rippleColor="@color/gray"
+        app:mrl_rippleDuration="350"
+        app:mrl_rippleFadeDuration="75"
+        app:mrl_rippleHover="true"
+        app:mrl_rippleOverlay="true">
+        <LinearLayout
+            android:background="@color/colorPrimary"
+            android:id="@+id/item"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:src="@drawable/card_bg"
+                android:layout_width="130dp"
+                android:layout_height="157dp"></ImageView>
+            
+            <TextView
+                android:id="@+id/txtLabel"
+                android:textSize="@dimen/font_xxl"
+                android:text="Kas"
+                android:textColor="@color/white"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="-130dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/txtAmount"
+                android:textSize="@dimen/font_xxxxl"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginTop="5dp"
+                android:layout_marginLeft="20dp"
+                android:text="Rp. 7.000.000"
+                android:layout_width="match_parent"
+                android:layout_height="30dp">
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/btnDetail"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_gravity="right"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:background="@drawable/button_white_transparent"
+                android:textAllCaps="false"
+                android:text="Detail"
+                android:layout_width="85dp"
+                android:layout_height="35dp"></TextView>
+
+        </LinearLayout>
+    </com.balysv.materialripple.MaterialRippleLayout>
+</androidx.cardview.widget.CardView>
